@@ -77,7 +77,7 @@ func handleRequest() {
 	router := mux.NewRouter()
 	router.HandleFunc("/api/search", getByTitle)
 	log.Fatal(http.ListenAndServe(":4002", handlers.CORS(
-		handlers.AllowedOrigins([]string{"http://localhost:4002"}),
+		handlers.AllowedOrigins([]string{"http://localhost:4321"}),
 		handlers.AllowedMethods([]string{"GET"}),
 	)(router)))
 }
